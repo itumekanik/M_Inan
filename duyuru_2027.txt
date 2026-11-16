@@ -2,9 +2,9 @@
 
 İstanbul Teknik Üniversitesi İnşaat Mühendisliği Bölümü'nün 1947'den bu yana kesintisiz sürdürdüğü Mustafa İnan Seminerleri, 2027 yılında 80. yılını kutluyor.
 
-Şubat 2027'de başlayacak 80. Yıl Mustafa İnan Seminerleri için inşaat mühendisliği ve mekaniğin farklı alanlarında çalışan akademisyen ve araştırmacıları, güncel çalışmalarını bölümümüzle paylaşmaya davet ediyoruz.
+Mart 2027'de başlayacak 80. Yıl Mustafa İnan Seminerleri için inşaat mühendisliği ve mekaniğin farklı alanlarında çalışan akademisyen ve araştırmacıları, güncel çalışmalarını bölümümüzle paylaşmaya davet ediyoruz.
 
-Seminerler, 2026–2027 Bahar Dönemi'nde haftalık olarak, Çarşamba günleri saat 15:30'da İTÜ İnşaat Fakültesi'nde hibrit formatta (fiziksel katılım + Zoom) gerçekleştirilecektir. Her oturum yaklaşık 1 saattir (sunum + soru-cevap); sunumlar Türkçe veya İngilizce yapılabilir.
+Seminerler, Mart – Nisan 2027 tarihleri arasında haftalık olarak, Çarşamba günleri saat 15:30'da İTÜ İnşaat Fakültesi'nde hibrit formatta (fiziksel katılım + Zoom) gerçekleştirilecektir. Her oturum yaklaşık 1 saattir (sunum + soru-cevap); sunumlar Türkçe veya İngilizce yapılabilir.
 
 Konu alanları (yol gösterici niteliktedir):
 - Yapı ve Deprem Mühendisliği
@@ -22,13 +22,13 @@ Başvuru:
 - Konuşmacı(lar)ın adı, unvanı ve kurumu
 - 200–400 kelimelik özet (Türkçe veya İngilizce)
 - Konuşmacı için kısa özgeçmiş
-- Tercih edilen / uygun olmayan tarihler (Şubat–Mayıs 2027)
+- Tercih edilen / uygun olmayan tarihler (Mart–Nisan 2027)
 
 Önemli Tarihler:
 - Son başvuru tarihi .............. 18 Aralık 2026
 - Değerlendirme sonuçları ......... 8 Ocak 2027
 - Seminer programının ilanı ....... 29 Ocak 2027
-- İlk seminer ..................... Şubat 2027
+- Seminerler ...................... Mart – Nisan 2027
 
 Çağrı metninin tamamı, başvuru şablonu ve geçen yılın (79. Yıl, 2026) seminer arşivi için:
 https://itumekanik.github.io/M_Inan/
